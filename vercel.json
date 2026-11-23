@@ -2,20 +2,122 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/Dodd-Campaign-Overview-Since-Launch-11-09-26",
+      "destination": "/Dodd-Campaign-Overview-Since-Launch-11-23-26",
+      "permanent": false
+    },
+    {
+      "source": "/Dodd-Campaign-Overview-Since-Launch-11-09-26.html",
+      "destination": "/Dodd-Campaign-Overview-Since-Launch-11-23-26",
+      "permanent": false
+    },
+    {
+      "source": "/Dodd-Auto-Campaign-Performance-Since-Launch-11-09-26",
+      "destination": "/Dodd-Auto-Campaign-Performance-Since-Launch-11-23-26",
+      "permanent": false
+    },
+    {
+      "source": "/Dodd-Auto-Campaign-Performance-Since-Launch-11-09-26.html",
+      "destination": "/Dodd-Auto-Campaign-Performance-Since-Launch-11-23-26",
+      "permanent": false
+    },
+    {
+      "source": "/Dodd-Home-Campaign-Performance-Since-Launch-11-09-26",
+      "destination": "/Dodd-Home-Campaign-Performance-Since-Launch-11-23-26",
+      "permanent": false
+    },
+    {
+      "source": "/Dodd-Home-Campaign-Performance-Since-Launch-11-09-26.html",
+      "destination": "/Dodd-Home-Campaign-Performance-Since-Launch-11-23-26",
+      "permanent": false
+    },
+    {
+      "source": "/Dodd-Inbound-Call-Review-11-09-26",
+      "destination": "/Dodd-Inbound-Call-Review-11-23-26",
+      "permanent": false
+    },
+    {
+      "source": "/Dodd-Inbound-Call-Review-11-09-26.html",
+      "destination": "/Dodd-Inbound-Call-Review-11-23-26",
+      "permanent": false
+    },
+    {
+      "source": "/Dodd-Lead-to-Sale-Gap-Analysis-11-09-26",
+      "destination": "/Dodd-Lead-to-Sale-Gap-Analysis-11-23-26",
+      "permanent": false
+    },
+    {
+      "source": "/Dodd-Lead-to-Sale-Gap-Analysis-11-09-26.html",
+      "destination": "/Dodd-Lead-to-Sale-Gap-Analysis-11-23-26",
+      "permanent": false
+    },
+    {
+      "source": "/Dodd-Monthly-Sales-by-Source-11-09-26",
+      "destination": "/Dodd-Monthly-Sales-by-Source-11-23-26",
+      "permanent": false
+    },
+    {
+      "source": "/Dodd-Monthly-Sales-by-Source-11-09-26.html",
+      "destination": "/Dodd-Monthly-Sales-by-Source-11-23-26",
+      "permanent": false
+    },
+    {
+      "source": "/Dodd-Source-ZIP-Sales-11-09-26",
+      "destination": "/Dodd-Source-ZIP-Sales-11-23-26",
+      "permanent": false
+    },
+    {
+      "source": "/Dodd-Source-ZIP-Sales-11-09-26.html",
+      "destination": "/Dodd-Source-ZIP-Sales-11-23-26",
+      "permanent": false
+    },
+    {
+      "source": "/Dodd-Producer-Pipeline-11-09-26",
+      "destination": "/Dodd-Producer-Pipeline-11-23-26",
+      "permanent": false
+    },
+    {
+      "source": "/Dodd-Producer-Pipeline-11-09-26.html",
+      "destination": "/Dodd-Producer-Pipeline-11-23-26",
+      "permanent": false
+    },
+    {
+      "source": "/Dodd-ZIP-Sales-11-09-26.csv",
+      "destination": "/Dodd-ZIP-Sales-11-23-26.csv",
+      "permanent": false
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
       ]
     },
     {
       "source": "/",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
       ]
     }
   ]
