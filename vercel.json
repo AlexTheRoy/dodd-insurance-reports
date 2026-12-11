@@ -5,22 +5,22 @@
   "redirects": [
     {
       "source": "/Dodd-Campaign-Overview-Since-Launch-11-09-26",
-      "destination": "/Dodd-Campaign-Overview-Since-Launch-11-23-26",
+      "destination": "/Dodd-Campaign-Overview-Since-Launch-12-10-26",
       "permanent": false
     },
     {
       "source": "/Dodd-Campaign-Overview-Since-Launch-11-09-26.html",
-      "destination": "/Dodd-Campaign-Overview-Since-Launch-11-23-26",
+      "destination": "/Dodd-Campaign-Overview-Since-Launch-12-10-26",
       "permanent": false
     },
     {
       "source": "/Dodd-Auto-Campaign-Performance-Since-Launch-11-09-26",
-      "destination": "/Dodd-Auto-Campaign-Performance-Since-Launch-11-23-26",
+      "destination": "/Dodd-Auto-Campaign-Performance-Since-Launch-12-10-26",
       "permanent": false
     },
     {
       "source": "/Dodd-Auto-Campaign-Performance-Since-Launch-11-09-26.html",
-      "destination": "/Dodd-Auto-Campaign-Performance-Since-Launch-11-23-26",
+      "destination": "/Dodd-Auto-Campaign-Performance-Since-Launch-12-10-26",
       "permanent": false
     },
     {
@@ -35,12 +35,12 @@
     },
     {
       "source": "/Dodd-Inbound-Call-Review-11-09-26",
-      "destination": "/Dodd-Inbound-Call-Review-11-23-26",
+      "destination": "/Dodd-Inbound-Call-Review-12-10-26",
       "permanent": false
     },
     {
       "source": "/Dodd-Inbound-Call-Review-11-09-26.html",
-      "destination": "/Dodd-Inbound-Call-Review-11-23-26",
+      "destination": "/Dodd-Inbound-Call-Review-12-10-26",
       "permanent": false
     },
     {
@@ -86,6 +86,36 @@
     {
       "source": "/Dodd-ZIP-Sales-11-09-26.csv",
       "destination": "/Dodd-ZIP-Sales-11-23-26.csv",
+      "permanent": false
+    },
+    {
+      "source": "/Dodd-Campaign-Overview-Since-Launch-11-23-26",
+      "destination": "/Dodd-Campaign-Overview-Since-Launch-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/Dodd-Campaign-Overview-Since-Launch-11-23-26.html",
+      "destination": "/Dodd-Campaign-Overview-Since-Launch-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/Dodd-Auto-Campaign-Performance-Since-Launch-11-23-26",
+      "destination": "/Dodd-Auto-Campaign-Performance-Since-Launch-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/Dodd-Auto-Campaign-Performance-Since-Launch-11-23-26.html",
+      "destination": "/Dodd-Auto-Campaign-Performance-Since-Launch-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/Dodd-Inbound-Call-Review-11-23-26",
+      "destination": "/Dodd-Inbound-Call-Review-12-10-26",
+      "permanent": false
+    },
+    {
+      "source": "/Dodd-Inbound-Call-Review-11-23-26.html",
+      "destination": "/Dodd-Inbound-Call-Review-12-10-26",
       "permanent": false
     }
   ],
